@@ -1,0 +1,3 @@
+- [x] Change header border-bottom color to a lighter shade for better visibility
+- [x] Add media queries for tablets (max-width: 768px) and mobiles (max-width: 480px) to improve responsiveness
+- [ ] Test the changes on different screen sizes
